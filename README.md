@@ -107,7 +107,7 @@ YapilanIslemler (TEXT)
 IscilikUcreti (DECIMAL(10,2))
 MalzemeUcreti (DECIMAL(10,2))
 ToplamTutar (DECIMAL(10,2))
--------------------------------------------------------------------------------------------
+
 ✨ Uygulama Özellikleri (CRUD)
 ----------------------------------------------------------------------------
 👤 Müşteri Yönetimi:
