@@ -12,6 +12,7 @@
     <FileAlignment>512</FileAlignment>
     <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
     <Deterministic>true</Deterministic>
+    <RestoreProjectStyle>PackageReference</RestoreProjectStyle>
   </PropertyGroup>
   <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
     <PlatformTarget>AnyCPU</PlatformTarget>
@@ -32,6 +33,9 @@
     <ErrorReport>prompt</ErrorReport>
     <WarningLevel>4</WarningLevel>
   </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="MySql.Data" Version="26.10.0" />
+  </ItemGroup>
   <ItemGroup>
     <Reference Include="System" />
     <Reference Include="System.Core" />
@@ -54,10 +58,28 @@
     </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Database\DbBaglanti.cs" />
+    <Compile Include="Models\IslemSonucu.cs" />
+    <Compile Include="Models\ValidationResult.cs" />
+    <Compile Include="Models\Musteri.cs" />
+    <Compile Include="Models\Arac.cs" />
+    <Compile Include="Models\ServisKaydi.cs" />
+    <Compile Include="Repositories\MusteriRepository.cs" />
+    <Compile Include="Repositories\AracRepository.cs" />
+    <Compile Include="Repositories\ServisKaydiRepository.cs" />
+    <Compile Include="Validators\MusteriValidator.cs" />
+    <Compile Include="Validators\AracValidator.cs" />
+    <Compile Include="Validators\ServisKaydiValidator.cs" />
+    <Compile Include="Services\MusteriService.cs" />
+    <Compile Include="Services\AracService.cs" />
+    <Compile Include="Services\ServisKaydiService.cs" />
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>
       <LastGenOutput>Resources.Designer.cs</LastGenOutput>
       <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
     </EmbeddedResource>
     <Compile Include="Properties\Resources.Designer.cs">
       <AutoGen>True</AutoGen>
